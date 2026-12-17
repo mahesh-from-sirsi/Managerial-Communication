@@ -3,3 +3,17 @@
 
 /* Default charcoal theme; retain white paper for printing. */
 :root{color-scheme:dark}body{background:var(--bg)}.btn:hover{color:#07131e}.btn.secondary:hover{color:var(--cyan)}@media print{:root{color-scheme:light;--bg:#fff;--panel:#fff;--panel2:#eee;--text:#111;--muted:#444;--line:#bbb;--cyan:#075b60;--gold:#654500;--shadow:none}body,.card,.panel,.q,.source-page,.topic p{background:#fff;color:#111}.top{display:none}.card,.panel{box-shadow:none}}
+
+/* Module dropdown, matching Marketing Lab navigation. */
+.module-menu{position:relative;margin:0;padding:0;border:0;background:transparent;font-size:13px;line-height:1.5}
+.module-menu summary{display:flex;align-items:center;gap:7px;list-style:none;color:var(--cyan);cursor:pointer;padding:0 2px;font-weight:600;white-space:nowrap}
+.module-menu summary::-webkit-details-marker{display:none}
+.module-menu summary::after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-4px}
+.module-menu[open] summary::after{transform:rotate(225deg);margin-top:4px}
+.module-menu-panel{position:absolute;z-index:100;top:calc(100% + 8px);left:0;width:min(340px,calc(100vw - 42px));border:1px solid var(--line);border-radius:12px;padding:6px;background:var(--panel);box-shadow:0 12px 30px #0008}
+.nav .module-menu-panel a{display:block;padding:9px 11px;border-radius:7px;white-space:normal;line-height:1.4}
+.nav .module-menu-panel a:hover,.nav .module-menu-panel a:focus-visible,.nav .module-menu-panel a[aria-current="page"]{background:var(--panel2)}
+.module-menu-panel strong{display:block;font-size:13px;color:var(--gold);margin-bottom:2px}
+.module-menu summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.module-menu-overview{border-top:1px solid var(--line);margin-top:4px}
+@media(max-width:700px){.module-menu-panel{position:relative;top:auto;left:auto;margin-top:6px;box-shadow:none}}
